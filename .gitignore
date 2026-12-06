@@ -1,0 +1,21 @@
+# Environment / secrets (the app never needs these, but never commit them)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Build output
+_site/
+
+# IDEs / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
