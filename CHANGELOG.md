@@ -7,10 +7,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Changed
-- Page heading is now "tube-digest-spa" to match the repository name.
-- GitHub Actions workflow updated to Node 24 action versions (`checkout@v7`, `configure-pages@v6`, `upload-pages-artifact@v5`, `deploy-pages@v5`).
-
 ## [1.0.0] - 2026-12-06
 
 ### Added
@@ -28,7 +24,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Offline Demo mode with a clearly labelled sample that is never saved to history.
 - Concept map prompt asks for 4 to 6 concepts with short noun-phrase names and 2 or 3 plain-language
   details, so the map is easy to scan; the Demo sample follows the same style.
-- GitHub Pages deployment workflow and documentation in `docs/`.
+- GitHub Pages deployment workflow (Node 24 action versions) and documentation in `docs/`.
+- Page heading and browser title are "tube-digest-spa", matching the repository name.
 - Code is split into `index.html`, `assets/styles.css` and `assets/app.js`, so the Content Security Policy
   does not need `'unsafe-inline'` for scripts or styles.
 
