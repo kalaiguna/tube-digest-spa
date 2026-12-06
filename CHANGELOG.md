@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Page heading is now "tube-digest-spa" to match the repository name.
+- GitHub Actions workflow updated to Node 24 action versions (`checkout@v7`, `configure-pages@v6`, `upload-pages-artifact@v5`, `deploy-pages@v5`).
+
 ## [1.0.0] - 2026-12-06
 
 ### Added
